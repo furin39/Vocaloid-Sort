@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ad01bc8c3226c04a9a4e30154d74547, type: 3}
+  m_Name: Level 1
+  m_EditorClassIdentifier: Assembly-CSharp::LevelData
+  levelNumber: 0
+  timeLimit: 60
+  backgroundImage: {fileID: 748970383736454003, guid: 0327e408caaac2340b435369a4f98a3c, type: 3}
+  tilePositions:
+  - {x: 2.9, y: 2.61, z: 0}
+  - {x: -0.88, y: -1.11, z: 0}
+  - {x: -2.95, y: 2.7, z: 0}
+  - {x: 1.05, y: 2.64, z: 0}
+  - {x: -2.94, y: -1.03, z: 0}
+  - {x: -2.89, y: 0.83, z: 0}
+  - {x: 1.13, y: 0.75, z: 0}
+  - {x: 3.06, y: -1.09, z: 0}
+  - {x: -1.09, y: 2.66, z: 0}
+  - {x: 1.23, y: -1.08, z: 0}
+  - {x: 3.01, y: 0.85, z: 0}
+  - {x: -1.03, y: 0.8, z: 0}
+  tileLayers: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000i
+  tileTypes: 000000000100000001000000070000000000000007000000010000000700000000000000000000000000000000000000i
